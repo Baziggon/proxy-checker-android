@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Иконка «цифровой дождь»: чёрный экран, колонки катаканы и символов,
+  голова колонки — белый, хвост гаснет в тёмно-зелёный.
+  Столбики сгруппированы по колонкам, чтобы порядок отрисовки был сверху вниз.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Фон: чёрный экран с лёгкой зелёной подсветкой -->
+    <path
+        android:pathData="M0,0h108v108h-108z"
+        android:fillColor="#000603" />
+
+    <!-- Колонка 1 (x=10) -->
+    <path android:pathData="M7,4h4v4h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M7,10h4v3h-4z" android:fillColor="#00E85F" />
+    <path android:pathData="M7,15h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M7,20h4v3h-4z" android:fillColor="#00A844" />
+
+    <!-- Колонка 2 (x=20) -->
+    <path android:pathData="M17,2h4v4h-4z" android:fillColor="#00B94A" />
+    <path android:pathData="M17,8h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M17,13h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M17,18h4v3h-4z" android:fillColor="#085125" />
+    <path android:pathData="M17,23h4v3h-4z" android:fillColor="#053A1B" />
+
+    <!-- Колонка 3 (x=30) -->
+    <path android:pathData="M27,6h4v4h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M27,12h4v3h-4z" android:fillColor="#00DD58" />
+    <path android:pathData="M27,17h4v3h-4z" android:fillColor="#00B94A" />
+    <path android:pathData="M27,22h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M27,27h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M27,32h4v3h-4z" android:fillColor="#085125" />
+
+    <!-- Колонка 4 (x=40) -->
+    <path android:pathData="M37,12h4v4h-4z" android:fillColor="#BFFFDC" />
+    <path android:pathData="M37,18h4v3h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M37,23h4v3h-4z" android:fillColor="#00D956" />
+    <path android:pathData="M37,28h4v3h-4z" android:fillColor="#00B34A" />
+    <path android:pathData="M37,33h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M37,38h4v3h-4z" android:fillColor="#0A6B31" />
+
+    <!-- Колонка 5 (x=50) -->
+    <path android:pathData="M47,3h4v4h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M47,9h4v3h-4z" android:fillColor="#00E85F" />
+    <path android:pathData="M47,14h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M47,19h4v3h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M47,24h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M47,29h4v3h-4z" android:fillColor="#0A6B31" />
+
+    <!-- Колонка 6 (x=60) -->
+    <path android:pathData="M57,1h4v4h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M57,7h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M57,12h4v3h-4z" android:fillColor="#085125" />
+    <path android:pathData="M57,17h4v3h-4z" android:fillColor="#053A1B" />
+
+    <!-- Колонка 7 (x=70) -->
+    <path android:pathData="M67,8h4v4h-4z" android:fillColor="#BFFFDC" />
+    <path android:pathData="M67,14h4v3h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M67,19h4v3h-4z" android:fillColor="#00D956" />
+    <path android:pathData="M67,24h4v3h-4z" android:fillColor="#00B34A" />
+    <path android:pathData="M67,29h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M67,34h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M67,39h4v3h-4z" android:fillColor="#085125" />
+
+    <!-- Колонка 8 (x=80) -->
+    <path android:pathData="M77,4h4v4h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M77,10h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M77,15h4v3h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M77,20h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M77,25h4v3h-4z" android:fillColor="#085125" />
+
+    <!-- Колонка 9 (x=90) -->
+    <path android:pathData="M87,10h4v4h-4z" android:fillColor="#00E85F" />
+    <path android:pathData="M87,16h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M87,21h4v3h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M87,26h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M87,31h4v3h-4z" android:fillColor="#053A1B" />
+
+    <!-- Колонка 10 (x=100) -->
+    <path android:pathData="M97,15h4v4h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M97,21h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M97,26h4v3h-4z" android:fillColor="#085125" />
+
+    <!-- Нижняя часть экрана: гаснущий дождь, чтобы не было пустоты -->
+    <path android:pathData="M7,62h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M7,67h4v3h-4z" android:fillColor="#053A1B" />
+    <path android:pathData="M17,70h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M17,75h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M17,80h4v3h-4z" android:fillColor="#085125" />
+    <path android:pathData="M27,58h4v3h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M27,63h4v3h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M27,68h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M37,66h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M37,71h4v3h-4z" android:fillColor="#053A1B" />
+    <path android:pathData="M47,60h4v3h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M47,65h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M47,70h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M47,75h4v3h-4z" android:fillColor="#085125" />
+    <path android:pathData="M57,56h4v3h-4z" android:fillColor="#BFFFDC" />
+    <path android:pathData="M57,62h4v3h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M57,67h4v3h-4z" android:fillColor="#00D956" />
+    <path android:pathData="M57,72h4v3h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M57,77h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M67,68h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M67,73h4v3h-4z" android:fillColor="#053A1B" />
+    <path android:pathData="M77,62h4v3h-4z" android:fillColor="#00FF6A" />
+    <path android:pathData="M77,67h4v3h-4z" android:fillColor="#00C952" />
+    <path android:pathData="M77,72h4v3h-4z" android:fillColor="#0A6B31" />
+    <path android:pathData="M87,60h4v3h-4z" android:fillColor="#00A844" />
+    <path android:pathData="M87,65h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M87,70h4v3h-4z" android:fillColor="#085125" />
+    <path android:pathData="M97,58h4v3h-4z" android:fillColor="#0C8A3D" />
+    <path android:pathData="M97,63h4v3h-4z" android:fillColor="#085125" />
+
+    <!-- Подпись: те же цифры, что видит пользователь в терминале -->
+    <path
+        android:pathData="M28,92h52v1.5h-52z"
+        android:fillColor="#3300FF6A" />
+</vector>

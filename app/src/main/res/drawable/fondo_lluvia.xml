@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Фон приложения в духе цифрового дождя: чёрный экран,
+  редкие тусклые штрихи кода. Достаточно приглушённые, чтобы не мешать тексту.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="192dp"
+    android:viewportWidth="108"
+    android:viewportHeight="192">
+
+    <path android:pathData="M0,0h108v192h-108z" android:fillColor="#000804" />
+
+    <!-- Колонка 1 -->
+    <path android:pathData="M5,0h1.6v5h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M5,7h1.6v4h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M5,13h1.6v6h-1.6z" android:fillColor="#082115" />
+    <path android:pathData="M5,70h1.6v5h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M5,77h1.6v4h-1.6z" android:fillColor="#082115" />
+
+    <!-- Колонка 2 -->
+    <path android:pathData="M16,0h1.6v8h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M16,10h1.6v5h-1.6z" android:fillColor="#072016" />
+    <path android:pathData="M16,120h1.6v7h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M16,129h1.6v4h-1.6z" android:fillColor="#082115" />
+
+    <!-- Колонка 3 -->
+    <path android:pathData="M27,0h1.6v4h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M27,6h1.6v6h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M27,40h1.6v8h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M27,50h1.6v5h-1.6z" android:fillColor="#072016" />
+    <path android:pathData="M27,150h1.6v6h-1.6z" android:fillColor="#0A2A19" />
+
+    <!-- Колонка 4 -->
+    <path android:pathData="M38,0h1.6v6h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M38,8h1.6v4h-1.6z" android:fillColor="#072016" />
+    <path android:pathData="M38,96h1.6v7h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M38,105h1.6v4h-1.6z" android:fillColor="#082115" />
+    <path android:pathData="M38,170h1.6v8h-1.6z" android:fillColor="#0A2A19" />
+
+    <!-- Колонка 5 -->
+    <path android:pathData="M49,0h1.6v5h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M49,7h1.6v5h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M49,20h1.6v9h-1.6z" android:fillColor="#082115" />
+    <path android:pathData="M49,132h1.6v6h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M49,140h1.6v5h-1.6z" android:fillColor="#082115" />
+
+    <!-- Колонка 6 -->
+    <path android:pathData="M60,0h1.6v7h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M60,9h1.6v4h-1.6z" android:fillColor="#072016" />
+    <path android:pathData="M60,58h1.6v6h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M60,66h1.6v4h-1.6z" android:fillColor="#082115" />
+    <path android:pathData="M60,110h1.6v8h-1.6z" android:fillColor="#0A2A19" />
+
+    <!-- Колонка 7 -->
+    <path android:pathData="M71,0h1.6v4h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M71,6h1.6v6h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M71,84h1.6v7h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M71,93h1.6v5h-1.6z" android:fillColor="#072016" />
+    <path android:pathData="M71,158h1.6v10h-1.6z" android:fillColor="#0A2A19" />
+
+    <!-- Колонка 8 -->
+    <path android:pathData="M82,0h1.6v8h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M82,10h1.6v5h-1.6z" android:fillColor="#082115" />
+    <path android:pathData="M82,30h1.6v6h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M82,122h1.6v7h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M82,131h1.6v4h-1.6z" android:fillColor="#082115" />
+
+    <!-- Колонка 9 -->
+    <path android:pathData="M93,0h1.6v5h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M93,7h1.6v4h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M93,44h1.6v8h-1.6z" android:fillColor="#082115" />
+    <path android:pathData="M93,102h1.6v6h-1.6z" android:fillColor="#0E3A22" />
+    <path android:pathData="M93,144h1.6v8h-1.6z" android:fillColor="#0A2A19" />
+
+    <!-- Колонка 10 -->
+    <path android:pathData="M103,0h1.6v6h-1.6z" android:fillColor="#0A2A19" />
+    <path android:pathData="M103,8h1.6v5h-1.6z" android:fillColor="#072016" />
+    <path android:pathData="M103,76h1.6v7h-1.6z" android:fillColor="#0C3320" />
+    <path android:pathData="M103,136h1.6v6h-1.6z" android:fillColor="#082115" />
+</vector>

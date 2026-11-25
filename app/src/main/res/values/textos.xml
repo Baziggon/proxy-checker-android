@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_app">пиздец</string>
+
+    <!-- Грабер и валидатор прокси -->
+    <string name="titulo_graber">Грабер прокси</string>
+    <string name="linea_terminal">root@matriz:~$ ./graber --proxy --ports</string>
+    <string name="estado_listo">Готово к запуску</string>
+    <string name="recolectando">Собираю прокси из источников…</string>
+    <string name="recolectando_2">Источник %1$d из %2$d · собрано %3$d</string>
+    <string name="fuentes_cargadas">источников: %1$d</string>
+    <string name="validando">Проверяю %1$d прокси…</string>
+    <string name="duplicados_quitados">дубликатов убрано: %1$d</string>
+    <string name="arrancar">Запустить</string>
+    <string name="parar">Стоп</string>
+    <string name="terminado">Остановлено</string>
+    <string name="nada_que_validar">Нечего проверять: списки пустые или ссылки не открылись</string>
+    <string name="fin_validacion">Готово: валидных %1$d — можно давить «Стресс»</string>
+
+    <string name="etiqueta_fuentes">Источники: списки .txt или сайты с таблицами (по одной ссылке в строке)</string>
+    <string name="etiqueta_proxies">Свои прокси (host:port, по одному в строке)</string>
+    <string name="pista_fuentes">https://example.com/proxy-list.txt</string>
+    <string name="pista_proxies">1.2.3.4:8080</string>
+    <string name="etiqueta_url">Проверочный URL (должен возвращать IP)</string>
+    <string name="pista_url">https://api.ipify.org</string>
+    <string name="etiqueta_hilos">Потоки (до 500)</string>
+    <string name="etiqueta_timeout">Таймаут (мс)</string>
+
+    <string name="tarjeta_fuente">Собрано</string>
+    <string name="progreso_validos">Проверено %1$d из %2$d · %3$d/с</string>    <string name="tarjeta_provados">Проверено</string>
+    <string name="tarjeta_validos">Валидных</string>
+
+    <string name="latencia_vacia">Средняя: —</string>
+    <string name="latencia_media">Средняя: %d мс</string>
+    <string name="latencia_minmax">мин %1$d · макс %2$d мс</string>
+
+    <string name="titulo_validos">Валидные прокси</string>
+    <string name="lista_vacia">Пока пусто — запусти проверку.</string>
+
+    <string name="aviso_uso">Прокси — чужие машины: используй их только в законных целях и не гоняй через них приватные данные.</string>
+    <string name="url_vacia">Укажи проверочный URL, например https://api.ipify.org</string>
+    <string name="url_no_valida">Адрес непонятный: нужен http:// или https://</string>
+    <string name="hilos_incorrectos">Потоков: от 1 до 500</string>
+    <string name="prueba_graber">Грабер работает</string>
+
+    <!-- Нагрузочный тест (экран 3) -->
+    <string name="tab_graber">Грабер</string>
+    <string name="tab_puertos">Порты и IP</string>
+    <string name="tab_carga">Нагрузка</string>
+    <string name="titulo_estres">Нагрузочный тест</string>
+    <string name="etiqueta_objetivo">Адрес сайта или его IP</string>
+    <string name="pista_objetivo">https://example.com или 203.0.113.10</string>
+    <string name="etiqueta_hilos_carga">Потоков</string>
+    <string name="etiqueta_segundos">Длит. (с)</string>
+    <string name="arrancar_carga">Нагрузка</string>
+    <string name="boton_flood">Флуд</string>
+    <string name="boton_nagruzka">Нагрузка</string>
+    <string name="boton_ambos">Всё вместе</string>
+    <string name="titulo_estado_sitio">Состояние сайта</string>
+    <string name="estado_sitio_vacio">Пока не проверялся</string>
+    <string name="estado_sitio_titular_pista">Проверка сайта</string>
+    <string name="estado_sitio_tabla_pista">Коды ответов (сколько раз каждый)</string>
+    <string name="estado_sitio_ultimo">Последняя ошибка</string>
+    <string name="estado_sitio_primer_fallo">Первый сбой (через сколько от старта)</string>
+    <string name="estado_sitio_fallos">Почему не ответил</string>
+    <string name="estado_sitio_titular">%1$s · %2$d RPS · держит %3$d%%</string>
+    <string name="estado_sitio_fin">Итог: %1$s</string>
+    <string name="estado_sitio_segundos">на %1$d с</string>
+    <string name="modo_actual">Режим: %1$s · потоков %2$d</string>
+    <string name="estado_sitio_valor_hora">%1$s (в %2$s)</string>
+    <string name="estado_sitio_valor_seg">через %1$d с после старта</string>
+    <string name="estado_carga_listo">Keep-alive, обычные GET, как браузер. Сначала определи IP на вкладке «Порты и IP».</string>
+    <string name="estado_carga_en_curso">Стресс идёт · %1$d с из %2$d</string>
+    <string name="estado_carga_fin">Стресс окончен · запросов %1$d</string>
+    <string name="estado_carga_parada">Стресс остановлен</string>
+    <string name="sin_validos">Нагрузку можно запускать без прокси-списка</string>
+    <string name="objetivo_vacio">Укажи адрес сайта или IP, например 203.0.113.10</string>
+    <string name="carga_rps">RPS</string>
+    <string name="carga_peticiones">Запросы</string>
+    <string name="carga_error_sitio">4xx/5xx</string>
+    <string name="carga_error_proxy">Обрывы и таймауты</string>
+    <string name="carga_flujos">Соединений</string>
+    <string name="titulo_metodo">Куда бить</string>
+    <string name="metodo_sitio">По имени сайта (DNS, как в браузере)</string>
+    <string name="metodo_ip">По IP из поля (Host и SNI подставить)</string>
+    <string name="metodo_todos">По всем адресам из DNS сразу</string>
+    <string name="fuente_carga">Источник IP и список прокси берутся с вкладки «Порты и IP» и из грабера.</string>
+    <string name="ip_no_lista">Сначала нажми «Определить IP» на вкладке «Порты и IP».</string>
+    <string name="metodo_usado">Цель: %1$s · %2$d потоков</string>
+    <string name="carga_latencia">Средняя: —</string>
+    <string name="carga_latencia_valor">Средняя: %1$d мс</string>
+    <string name="aviso_estres">Стресс — только на свой сайт или на тот, чей владелец разрешил нагрузку.</string>
+
+    <!-- Сканер портов и стресс по портам -->
+    <string name="titulo_puertos">Открытые порты и стресс по ним</string>
+    <string name="pista_puertos">Проверяю каждый порт своим запросом: HTTP, TLS, DNS, Redis, memcached, Mongo, LDAP… и жду ответ. Пусто в списке — беру частые порты.</string>
+    <string name="pista_host">example.com или http://example.com</string>
+    <string name="pista_lista_puertos">1-1024 или 22,80,443,8080</string>
+    <string name="etiqueta_hilos_puertos">Потоков (до 400)</string>
+    <string name="arrancar_puertos">Сканер портов</string>
+    <string name="puertos_listo">Готово: укажи сайт и запусти сканер</string>
+    <string name="titulo_huella">IP сайта и DNS</string>
+    <string name="huella_ip">Внешний адрес</string>
+    <string name="huella_vacio">не определён</string>
+    <string name="boton_huella">Определить IP</string>
+    <string name="huella_hecha">IP: %1$s · %2$s</string>
+    <string name="puertos_en_curso">Идёт · %1$d с из %2$d · %3$d портов/с</string>
+    <string name="puertos_fin">Готово: открытых %1$d · проверено %2$d · отражений %3$d</string>
+    <string name="puertos_parado">Сканер остановлен</string>
+    <string name="puertos_abiertos">Открыто</string>
+    <string name="puertos_enviados">Проверено</string>
+    <string name="puertos_reflejos">Отражений</string>
+    <string name="titulo_abiertos">Открытые порты</string>
+    <string name="host_vacio">Укажи сайт или IP для сканера</string>
+    <string name="puertos_vacio">Порты не разобрал: нужно 1-1024 или 22,80,443</string>
+    <string name="host_no_resuelve">Не удалось разобрать адрес %1$s — проверь домен</string>
+
+    <!-- Pantalla de bienvenida (la que trae la plantilla) -->
+    <string name="bienvenida">Твоё приложение готово. Этот экран создал Hefesto: попроси агента добавить что угодно.</string>
+    <string name="titulo_tarjeta">Начни здесь</string>
+    <string name="texto_tarjeta">Код в app/src/main: экран собирается кодом в Pantalla.kt и ActividadPrincipal.kt, res/layout не используется.</string>
+    <string name="boton">Нажми меня</string>
+    <string name="sin_toques">Ты ещё не нажимал кнопку.</string>
+    <plurals name="toques">
+        <item quantity="one">Одно касание.</item>
+        <item quantity="other">%d касаний.</item>
+    </plurals>
+
+    <string name="ver_choques">Ошибки</string>
+    <string name="choques_titulo">Отчёт о падениях</string>
+    <string name="choques_vacio">Падений не записано. Если приложение всё же закрывается — значит, оно падает до того, как успевает включиться перехват: напиши, что было на экране в этот момент, и я посмотрю код.</string>
+    <string name="choques_archivo">Файл на телефоне:\n%s</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Палитра в духе «Матрицы»: цифровой дождь, терминал, фосфорный зелёный -->
+    <color name="hierro">#000A05</color>
+    <color name="crema">#01120A</color>
+    <color name="naranja">#00FF6A</color>
+    <color name="texto_suave">#3E8F62</color>
+    <color name="blanco">#C8FFD9</color>
+
+    <!-- Терминал -->
+    <color name="noche">#000804</color>
+    <color name="claro">#4DFF9A</color>
+    <color name="claro_suave">#2FAE6B</color>
+    <color name="claro_tenue">#1E7A4A</color>
+    <color name="brasa">#9BFFC4</color>
+    <color name="alerta">#FF4D6A</color>
+    <color name="negro_codigo">#000603</color>
+</resources>
